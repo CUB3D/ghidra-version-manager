@@ -1,0 +1,6 @@
+name = "FridaHookGen"
+slug = "ghidra-frida-hook-gen"
+repo_user = "CENSUS"
+repo_repo = "ghidra-frida-hook-gen"
+
+kind = "DownloadAndExtract"
